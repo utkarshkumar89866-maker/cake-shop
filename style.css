@@ -1,0 +1,126 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', sans-serif;
+}
+
+body {
+    background-color: #fff9f0; /* Creamy background */
+    color: #4a4a4a;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #ffb7b2; /* Pastel Pink */
+    color: white;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+}
+
+.nav-links li {
+    display: inline;
+    margin-left: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* Hero Section */
+header {
+    background-color: #ffdac1; /* Peach */
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    color: #d64161;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #d64161;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Menu Grid */
+#menu {
+    padding: 50px;
+    text-align: center;
+}
+
+.cake-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.cake-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    width: 250px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.placeholder-img {
+    font-size: 4rem;
+    margin-bottom: 15px;
+}
+
+.price {
+    display: block;
+    margin-top: 10px;
+    color: #d64161;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* About & Contact */
+#about, #contact {
+    padding: 50px;
+    text-align: center;
+    background-color: white;
+    margin: 20px auto;
+    max-width: 800px;
+    border-radius: 10px;
+}
+
+#contact {
+    background-color: #ffb7b2;
+    color: white;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #4a4a4a;
+    color: white;
+}
